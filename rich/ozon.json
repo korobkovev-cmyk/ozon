@@ -1,0 +1,119 @@
+{
+  "content": [
+    {
+      "widgetName": "raShowcase",
+      "type": "chess",
+      "blocks": [
+        {
+          "img": {
+            "src": "https://raw.githubusercontent.com/korobkovev-cmyk/ozon/main/rich/step-0.jpg",
+            "srcMobile": "https://raw.githubusercontent.com/korobkovev-cmyk/ozon/main/rich/step-0.jpg",
+            "alt": "Два диаметра для косметических карандашей",
+            "position": "to_the_edge",
+            "positionMobile": "to_the_edge",
+            "width": 627,
+            "height": 627,
+            "widthMobile": 627,
+            "heightMobile": 627
+          },
+          "title": {
+            "content": [
+              "Два диаметра для косметических карандашей"
+            ],
+            "size": "size4",
+            "color": "color1"
+          },
+          "text": {
+            "content": [
+              "Маленькое отверстие подходит для тонких карандашей, большое — для утолщённых. Выберите то, в которое карандаш входит свободно и без перекоса."
+            ],
+            "size": "size2",
+            "color": "color1"
+          }
+        },
+        {
+          "img": {
+            "src": "https://raw.githubusercontent.com/korobkovev-cmyk/ozon/main/rich/step-1.jpg",
+            "srcMobile": "https://raw.githubusercontent.com/korobkovev-cmyk/ozon/main/rich/step-1.jpg",
+            "alt": "Как заточить карандаш",
+            "position": "to_the_edge",
+            "positionMobile": "to_the_edge",
+            "width": 627,
+            "height": 627,
+            "widthMobile": 627,
+            "heightMobile": 627
+          },
+          "title": {
+            "content": [
+              "Как заточить карандаш"
+            ],
+            "size": "size4",
+            "color": "color1"
+          },
+          "text": {
+            "content": [
+              "Держите точилку ровно и плавно поворачивайте карандаш без сильного нажима. Если грифель мягкий, проверяйте кончик после каждого оборота."
+            ],
+            "size": "size2",
+            "color": "color1"
+          }
+        },
+        {
+          "img": {
+            "src": "https://raw.githubusercontent.com/korobkovev-cmyk/ozon/main/rich/step-2.jpg",
+            "srcMobile": "https://raw.githubusercontent.com/korobkovev-cmyk/ozon/main/rich/step-2.jpg",
+            "alt": "Тонкая линия или мягкий контур",
+            "position": "to_the_edge",
+            "positionMobile": "to_the_edge",
+            "width": 627,
+            "height": 627,
+            "widthMobile": 627,
+            "heightMobile": 627
+          },
+          "title": {
+            "content": [
+              "Тонкая линия или мягкий контур"
+            ],
+            "size": "size4",
+            "color": "color1"
+          },
+          "text": {
+            "content": [
+              "Для тонкой стрелки заточите карандаш поострее. Для растушёвки оставьте кончик слегка закруглённым."
+            ],
+            "size": "size2",
+            "color": "color1"
+          }
+        },
+        {
+          "img": {
+            "src": "https://raw.githubusercontent.com/korobkovev-cmyk/ozon/main/rich/step-3.jpg",
+            "srcMobile": "https://raw.githubusercontent.com/korobkovev-cmyk/ozon/main/rich/step-3.jpg",
+            "alt": "Стружка остаётся внутри",
+            "position": "to_the_edge",
+            "positionMobile": "to_the_edge",
+            "width": 627,
+            "height": 627,
+            "widthMobile": 627,
+            "heightMobile": 627
+          },
+          "title": {
+            "content": [
+              "Стружка остаётся внутри"
+            ],
+            "size": "size4",
+            "color": "color1"
+          },
+          "text": {
+            "content": [
+              "Снимите крышку над корзиной и вытряхните стружку. Удалите остатки грифеля с помощью стилуса из комплекта и закройте крышку."
+            ],
+            "size": "size2",
+            "color": "color1"
+          }
+        }
+      ]
+    }
+  ],
+  "version": 0.3
+}
